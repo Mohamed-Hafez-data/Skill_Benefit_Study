@@ -119,7 +119,8 @@ WHERE job_id IN(
     AND (job_location LIKE '%Egypt%' 
         OR job_work_from_home = True)
     AND (salary_year_avg IS NOT NULL
-        OR salary_hour_avg IS NOT NULL))
+        OR salary_hour_avg IS NOT NULL)
+)
 SELECT
     name AS company_name
     , job_title_short
@@ -136,4 +137,4 @@ WHERE
     job_no_degree_mention = true
 ORDER BY
 salary_year_avg DESC
-, salary_hour_avg DESC 
+, salary_hour_avg DESC;

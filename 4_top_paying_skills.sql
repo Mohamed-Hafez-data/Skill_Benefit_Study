@@ -1,5 +1,5 @@
 /* Question: What are the skills associated with
-highest pay adjusting for hourly and yearly pay
+highest pay? adjusting for hourly and yearly pay
 estimating a regular 40 hours a week for 48 weeks
 a year for hourly pay*/
 /* Note that these are highest paying so it works as 
@@ -25,4 +25,4 @@ GROUP BY
     skills
 ORDER BY
     average_yearly_pay DESC
-LIMIT 50
+LIMIT 50;

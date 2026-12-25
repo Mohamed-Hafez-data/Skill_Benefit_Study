@@ -1,5 +1,5 @@
 /* Question: what are the skills that are in high
-demand and pays well respectively */
+demand and pays well respectively? */
 
 WITH average_pay AS (
     SELECT
@@ -48,5 +48,5 @@ GROUP BY
     , average_salary
 ORDER BY
     demand DESC
-    , average_salary DESC
+    , average_salary DESC;
 

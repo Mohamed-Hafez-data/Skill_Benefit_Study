@@ -32,4 +32,4 @@ WHERE job_id IN(
         FROM Demanded_skills)
     )
     AND (job_location LIKE '%Egypt%' 
-        OR job_work_from_home = True)
+        OR job_work_from_home = True);
