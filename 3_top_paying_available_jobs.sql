@@ -1,7 +1,7 @@
 /* Question:
 Out of the available jobs which ones pay the most?
 */
--- Previous query for available jobs
+-- Query for available jobs
 
 WITH Demanded_skills AS (
     SELECT skills, skill_id

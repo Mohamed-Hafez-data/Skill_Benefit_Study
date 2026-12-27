@@ -16,7 +16,7 @@ WITH Demanded_skills AS (
     ORDER BY demand DESC
     LIMIT 5
 )
-SELECT job_id, job_title_short, job_no_degree_mention
+SELECT job_title_short, COUNT(job_id) AS job_demand 
 FROM job_postings_fact
 WHERE job_id IN(
     SELECT DISTINCT(job_id)
@@ -32,4 +32,6 @@ WHERE job_id IN(
         FROM Demanded_skills)
     )
     AND (job_location LIKE '%Egypt%' 
-        OR job_work_from_home = True);
+        OR job_work_from_home = True)
+GROUP BY job_title_short
+ORDER BY job_demand DESC;
