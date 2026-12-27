@@ -1,7 +1,7 @@
 # Introduction
 
 This project is an analysis to the data analyst job market, to find the in-demand skills, expected salary and job security to highlight what skills to learn.
-Want a detailed look here it is [Skill_Benefit_Study folder](/Skill_Benefit_Study/).
+Want a detailed look here it is [Skill_Benefit_Study folder](/1_high_demanded_skills.sql).
 # Background
 
 To enter the data analysis field this project is to answer some questions that are of interest to any enthusiast about the topic;
